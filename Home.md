@@ -49,27 +49,26 @@ Este projecto é, na sua grande maioria, baseado em autenticação e autorizaç�
 
 Scope:
 
-O projecto deverá ser genérico,ou seja,não deve estar aprisionado a nenhuma aplicação
-
+O projecto a realizar vai ser genérico,ou seja,não vai estar aprisionado a nenhuma aplicação
 Graças a isso,qualquer aplicação web que pretenda utilizar o modulo,poderá fazê-lo se respeitar o protocolo do mesmo.
 
 Este modulo permite:
-
--Autorizar e autenticar utilizadores a uma determinada aplicação de forma simples
-
--Gerir listas de utilizadores com acesso negado ou acesso parcial á aplicação
-
--
+-Autorizar e autenticar utilizadores a uma determinada aplicação de forma simples 
+-Gerir e controlar as permissoes de acesso a recursos por determinados utilizadores
+-Gestão de diferentes sessões de um mesmo utilizador em difentes clientes.
 
 Approach and deliverables:
+Este projecto será realizado utilizando a linguagem Javascript pois consideramos ser a linguagem mais apropriada para desenvolvimento de aplicações web onde será também utilizado o NodeJS como interpretador javascript devido á sua performance e escalabilidade.
+Para o gerenciamento de base de dados iremos usar o MYSQL/MariaDB pois este projecto irá ser integrado futuramente com um modulo que utiliza também MYSQL/MariaDB.
+Serão utilizados padrões/protocolos de autenticação e autorização tais como o SAML ,OAuth e Kerberos.
+O OpenID irá também ser utilizado para inserir uma camada de identidade ao protocolo OAuth.
 
-Este projecto irá utilizar (NodeJS,Express,MariaDB/MYSQL,SAML,OAUTH,OPENID,JAVASCRIPT,…)
 
 Obstáculos:
+Este projecto requer que exista bastante pesquisa e bastante espirito critico sempre em busca de maximizar a eficiência e garantir a segurança durante todo o processo de autenticação.
+Como este projecto utiliza também as identidades dos diferentes clientes ,poderá ser um obstaculo encontrar uma solução que respeite o Regulamento Geral sobre a Proteção de Dados.
+O gerenciamento de diferentes sessões do mesmo utilizador também pode vir a ser um obstáculo neste projecto.
 
--aplicar corretamente o Regulamento Geral de Proteção de Dados
-
--gestão de diferentes sessões do mesmo utilizador
 
 
 
