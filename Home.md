@@ -43,8 +43,9 @@ Objectivos:
 -Adquirir e demonstrar conhecimentos e habilidades de programação em JavaScript
 
 Justificação:
+O projecto permitirá aos alunos aplicar desenvolver e fortalecer, conhecimentos adquiridos ao longo do percurso académico tais como Programação Assincrona, Desenvovimento de API's e desenvolvimento de sistemas de informação seguindo os protocolos comuns da indústria. Como tal este servirá como momento pedagógico para os intervenientes, preparando-os para situações de mundo real e proporcionando-lhes não só as competências teóricas mas também o know-how cada vez mais relevante no mundo do trabalho.
 
-Este projecto é,na sua grande maioria,baseado em autenticação e autorização de clientes ao servidor,como tal,é evidente  a existência e necessidade de realizar um produto com alto nível de segurança.Para tal,é necessário existir uma profunda analise em cada decisão tomada.
+Este projecto é, na sua grande maioria, baseado em autenticação e autorização de clientes ao servidor, como tal, este tópico exigirá aos alunos a aquisição de habilidades técnicas no uso das tecnologias Kerberos, openId e SAML. É evidente a existência e necessidade de realizar um produto com alto nível de segurança para tal, é necessário existir uma profunda análise em cada decisão tomada.
 
 Scope:
 
