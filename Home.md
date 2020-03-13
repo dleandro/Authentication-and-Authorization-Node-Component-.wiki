@@ -77,3 +77,4 @@ O gerenciamento de diferentes sessões do mesmo utilizador também pode vir a se
 
 
 ## PLANO DO PROJECTO:
+![](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/blob/master/PlanoDeTrabalho.png)
