@@ -16,7 +16,7 @@ Data:10/03/2020
 
 Introdução:
 
-Nos dias que correm existe uma enorme necessidade de garantir e confirmar a identidade de utilizadores, principalmente no contexto de desenvolvimento aplicacional, como tal este será o tema abordado neste projeto. Dois conceitos importantes acerca deste tema são a autenticação e a autorização de utilizadores. Autenticação é o ato de confirmar a identidade de alguém e é necessária para percebermos que autorizações tem o utilizador autenticado. Autorização representa um meio para condicionar o acesso a determinados recursos privados. Assim sendo, o objetivo deste projeto é simplificar e automatizar todo este processo de autenticação e autorização de utilizadores. Este projeto consiste num módulo NodeJS que recebe dados de utilizadores que se tentam autenticar e devolve um objeto JSON com as permissões desse determinado utilizador.
+Nos dias que correm existe uma enorme necessidade de garantir e confirmar a identidade de utilizadores, principalmente no contexto de desenvolvimento aplicacional, como tal este será o tema abordado neste projecto. Dois conceitos importantes acerca deste tema são a autenticação e a autorização de utilizadores. Autenticação é o ato de confirmar a identidade de alguém e é necessária para percebermos que autorizações tem o utilizador autenticado. Autorização representa um meio para condicionar o acesso a determinados recursos privados. Assim sendo, o objectivo deste projecto é simplificar e automatizar todo este processo de autenticação e autorização de utilizadores. Este projecto consiste num módulo NodeJS que recebe dados de utilizadores que se tentam autenticar e devolve um objecto JSON com as permissões desse determinado utilizador.
 
 _&quot;There is little point in doing a project that merely regurgitates the work of others. Your own though, ideas and developments are important, and these are what people reading your report are interested in. Through your project you will develop not only your own skills, but also the ideas and work of others.&quot;_
 
@@ -32,9 +32,9 @@ Objectivos:
 
 -Garantir comunicações seguras e identificadas
 
--Garantir que é devidamente cumprido o **RGPD** (Regulamento Geral de Proteção de Dados)
+-Garantir que é devidamente cumprido o **RGPD** (Regulamento Geral de Protecção de Dados)
 
--Discutir padrões de arquitetura procurando uma solução geral e reutilizável
+-Discutir padrões de arquitectura procurando uma solução geral e reutilizável
 
 -Aplicar conhecimentos adquiridos no percurso académico pelos intervenientes
 
@@ -49,25 +49,25 @@ Este projecto é, na sua grande maioria, baseado em autenticação e autorizaç�
 
 Scope:
 
-O projecto a realizar vai ser genérico,ou seja,não vai estar aprisionado a nenhuma aplicação
-Graças a isso,qualquer aplicação web que pretenda utilizar o modulo,poderá fazê-lo se respeitar o protocolo do mesmo.
+O projecto a realizar deve ser genérico e modular, ou seja, não pode restringir a web app que o integra a uma determinada estrutura visto que tem como objectivo ser incorporado numa aplicação preexistente da gfi.
+Embora a elaboração do projecto siga as directivas e ideais da gfi idealmente, qualquer aplicação web que pretenda utilizar o módulo, poderá fazê-lo se respeitar o protocolo do mesmo.
 
 Este modulo permite:
 -Autorizar e autenticar utilizadores a uma determinada aplicação de forma simples 
--Gerir e controlar as permissoes de acesso a recursos por determinados utilizadores
--Gestão de diferentes sessões de um mesmo utilizador em difentes clientes.
+-Gerir e controlar as permissões de acesso a recursos por determinados utilizadores
+-Gestão de diferentes sessões de um mesmo utilizador em diferentes clientes.
 
 Approach and deliverables:
 Este projecto será realizado utilizando a linguagem Javascript pois consideramos ser a linguagem mais apropriada para desenvolvimento de aplicações web onde será também utilizado o NodeJS como interpretador javascript devido á sua performance e escalabilidade.
-Para o gerenciamento de base de dados iremos usar o MYSQL/MariaDB pois este projecto irá ser integrado futuramente com um modulo que utiliza também MYSQL/MariaDB.
+Para a gestão da base de dados iremos usar o MYSQL/MariaDB pois este projecto irá ser integrado futuramente com um módulo que utiliza também MYSQL/MariaDB.
 Serão utilizados padrões/protocolos de autenticação e autorização tais como o SAML ,OAuth e Kerberos.
 O OpenID irá também ser utilizado para inserir uma camada de identidade ao protocolo OAuth.
 
 
 Obstáculos:
-Este projecto requer que exista bastante pesquisa e bastante espirito critico sempre em busca de maximizar a eficiência e garantir a segurança durante todo o processo de autenticação.
-Como este projecto utiliza também as identidades dos diferentes clientes ,poderá ser um obstaculo encontrar uma solução que respeite o Regulamento Geral sobre a Proteção de Dados.
-O gerenciamento de diferentes sessões do mesmo utilizador também pode vir a ser um obstáculo neste projecto.
+Este projecto requer que exista bastante pesquisa e bastante espírito critico sempre em busca de maximizar a eficiência e garantir a segurança durante todo o processo de autenticação.
+Como este projecto utiliza também as identidades dos diferentes clientes, poderá ser um obstáculo encontrar uma solução que respeite o Regulamento Geral sobre a Protecção de Dados.
+O gerenciamento de diferentes sessões do mesmo utilizador também pode vir a ser um obstáculo neste projecto, visto ser um desafio diferente do que os alunos tem encontrado ao longo da sua carreira.
 
 
 
