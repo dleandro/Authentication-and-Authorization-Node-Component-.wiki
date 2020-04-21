@@ -7,7 +7,7 @@ Existem variados usos e implementações para esta REST API, eis alguns exemplos
 
 Este módulo providência os meios para uma gestão segura e correta de utilizadores para os propósitos de criação tanto de software comercial como de software não comercial.
 
-# Aplicações que usam a API:
+### Aplicações que usam a API:
 * None yet
 
 ## Detalhes dos Endpoint
@@ -21,3 +21,13 @@ Disponível no **backoffice** fornecido.
 Retorna a lista de todos os objetos [User](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Objetos-da-API) presentes na base de dados.
 
 ***
+
+
+### User
+* Descreve um utilizador registado na aplicação
+```json
+{
+  id: 3,
+  username: "exampleUsername"
+}
+```
