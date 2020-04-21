@@ -18,6 +18,6 @@ Requer: Autenticação com um dos protocolos disponíveis.
 
 Disponível no **backoffice** fornecido.
 
-Retorna a lista de todos os objetos User presentes na base de dados.
+Retorna a lista de todos os objetos [User](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Objetos-da-API) presentes na base de dados.
 
 ***
