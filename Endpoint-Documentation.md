@@ -10,7 +10,7 @@ Este módulo providência os meios para uma gestão segura e correta de utilizad
 ### Aplicações que usam a API:
 * None yet
 
-## Detalhes dos Endpoint
+# Detalhes dos Endpoint
 A API está disponível em http://localhost:8082
 
 ### GET http://localhost:8082/user
@@ -22,7 +22,7 @@ Retorna a lista de todos os objetos [User](https://github.com/dleandro/Authentic
 
 ***
 
-
+## Objetos da API
 ### User
 * Descreve um utilizador registado na aplicação
 ```json
