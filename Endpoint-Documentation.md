@@ -116,9 +116,9 @@ roles: [{
 Tal como está demonstrado no código acima o role "developer" é um filho do role "admin", ou seja, o cargo "admin" terá sempre as permissões que o cargo  "developer" tem, mais outras permissões exclusivas de "admin".
 
 ### Users_Roles
-* Representa a ligação entre [User](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#user) e Roles, demonstrando o role de cada [User](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#user).
+* Representa a ligação entre [User](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#user) e [Roles](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#roles), demonstrando o [Role](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#roles) de cada [User](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#user).
 ```json
-roles: {
+users_roles: {
   id: 2,
   user_id: 1,
   role_id: 2,
@@ -128,3 +128,28 @@ roles: {
   active: "1"
 }
 ```
+
+### Permission
+* Descreve os endpoints da API que precisam de permissões para serem acedidos
+```json
+permission: [{
+  method: "POST",
+  path: "/backoffice"
+},{
+  method: "GET",
+  path: "/backoffice"
+}]
+```
+
+### Roles_Permission
+* Indica quais roles tem acesso a quais endpoints
+```json
+roles_permission: [{
+  role: 1,
+  permission: 1
+},{
+  role: 1,
+  permission: 2
+}]
+```
+No exemplo representado acima o [Role](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#roles) com o id 1 ("admin") tem permissões para aceder aos endpoints GET "/backoffice" e POST "/backoffice"
