@@ -75,7 +75,9 @@ body: {
 ```
 ***
 
-## Objetos da API
+## Objetos da API e Estrutura de dados
+* Esta API implementa um modelo de dados relacional em mariaDB, como tal, a base de dados cumpre a seguinte estrutura:
+ 
 ### User
 * Descreve um utilizador registado na aplicação
 ```json
@@ -83,5 +85,46 @@ user: {
   id: 3,
   username: "exampleUsername",
   password: "examplepass"
+}
+```
+### Lists
+* Descreve as listas a que um determinado utilizador pode ser sancionado
+```json
+lists: {
+  id: 2,
+  user_id: 6,
+  LIST: "BlackList",
+  start_date: "2020-04-09 02:55:05",
+  end_date: "2020-06-09 02:55:05",
+  updater: 10,
+  password: 1
+}
+```
+### Roles
+* Representa os vários cargos que podem ser atribuídos a um utilizador, os roles seguem uma estrutura hierárquica sendo assim passível de representar em forma de árvore.
+```json
+roles: [{
+  id: 2,
+  role: "developer",
+  parent_role: "1"
+},{
+  id: 1,
+  role: "admin",
+  parent_role: NULL
+}]
+```
+Tal como está demonstrado no código acima o role "developer" é um filho do role "admin", ou seja, o cargo "admin" terá sempre as permissões que o cargo  "developer" tem, mais outras permissões exclusivas de "admin".
+
+### Users_Roles
+* Representa a ligação entre [User](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#user) e Roles, demonstrando o role de cada [User](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#user).
+```json
+roles: {
+  id: 2,
+  user_id: 1,
+  role_id: 2,
+  start_date: "2020-04-09 02:55:05",
+  end_date: NULL,
+  updater: "developer"10,
+  active: "1"
 }
 ```
