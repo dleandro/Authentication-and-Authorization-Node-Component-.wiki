@@ -113,6 +113,107 @@ Disponível no **backoffice** fornecido.
 
 Retorna o conjunto de todos os objetos [Role](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#roles) presentes na base de dados.
 
+### POST http://localhost:8082/role
+Disponível no **backoffice** fornecido.
+
+Adiciona um novo objetos [Role](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#roles) na base de dados.
+```json
+body: {
+  role: {
+  id: 5,
+  role: "admin",
+  parent_role: 2
+}}
+```
+
+### DELETE http://localhost:8082/role/:id
+Disponível no **backoffice** fornecido.
+
+Apaga o objetos [Role](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#roles) especificado por id, da base de dados.
+
+### GET http://localhost:8082/role/:id
+Disponível no **backoffice** fornecido.
+
+Retorna o objetos [Role](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#roles) especificado por id.
+
+### GET http://localhost:8082/users-roles
+Disponível no **backoffice** fornecido.
+
+Retorna o conjunto de todos os objetos [Users_Roles](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#users_roles) presentes na base de dados.
+
+### POST http://localhost:8082/users-roles
+Disponível no **backoffice** fornecido.
+
+Adiciona um novo objeto [Users_Roles](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#users_roles) à base de dados, conectando um [Role](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#roles) a um [User](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#user)
+```json
+body: {
+  user: 1,
+  role: 2
+}
+```
+
+### GET http://localhost:8082/users-roles/active
+Disponível no **backoffice** fornecido.
+
+Retorna todos os objetos [Users_Roles](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#users_roles) que se encontram no estado "active".
+
+### GET http://localhost:8082/users-roles/active/user/:id
+Disponível no **backoffice** fornecido.
+
+Retorna a lista de [Roles](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#roles) do [User](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#user) representado por id que se encontram no estado "active".
+
+### GET http://localhost:8082/users-roles/:role-id/user/:id
+Disponível no **backoffice** fornecido.
+
+Retorna um [Role](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#roles) especificado por role-id do [User](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#user) representado por id.
+
+### GET http://localhost:8082/users-roles
+Disponível no **backoffice** fornecido.
+
+Retorna o conjunto de todos os objetos [Permission](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#permission) presentes na base de dados.
+
+### POST http://localhost:8082/permission
+Disponível no **backoffice** fornecido.
+
+Adiciona um novo objeto [Permission](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#permission) à base de dados.
+```json
+body: {
+  method: "GET",
+  path: "/homepage"
+}
+```
+### DELETE http://localhost:8082/permission
+Disponível no **backoffice** fornecido.
+
+Apaga o objeto [Permission](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#permission) correspondente ao representado no body do pedido.
+```json
+body: {
+  method: "GET",
+  path: "/homepage"
+}
+```
+
+### POST http://localhost:8082/roles-permission
+Disponível no **backoffice** fornecido.
+
+Adiciona um novo objeto [Roles_Permission](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#roles_permission) à base de dados, conectando um [Role](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#roles) a uma [Permission](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#permission) .
+```json
+body: {
+  role: 2,
+  permission: 1
+}
+```
+### DELETE http://localhost:8082/roles-permission
+Disponível no **backoffice** fornecido.
+
+Remove uma [Permission](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#permission) da lista de permissões de um [Role](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#roles).
+```json
+body: {
+  role: 2,
+  permission: 1
+}
+```
+
 ***
 
 ## Objetos da API e Estrutura de dados
