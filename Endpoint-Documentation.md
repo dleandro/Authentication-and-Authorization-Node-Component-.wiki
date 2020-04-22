@@ -296,3 +296,13 @@ roles_permission: [{
 }]
 ```
 No exemplo representado acima o [Role](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#roles) com o id 1 ("admin") tem permissões para aceder aos endpoints GET "/backoffice" e POST "/backoffice"
+
+### Users_History
+* Registo de todos os logins dos [Users](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#user)
+```json
+roles_permission: {
+  user_id: 1,
+  DATE: "2020-04-09 02:55:05",
+  description: "Login using azure idp with saml protocol"
+}
+```
