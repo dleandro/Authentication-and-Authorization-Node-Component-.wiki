@@ -73,6 +73,46 @@ body: {
       password: "UpdatedPass"
 }
 ```
+
+### GET http://localhost:8082/list
+Disponível no **backoffice** fornecido.
+
+Retorna o conjunto de todos os objetos [List](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#lists).
+
+### POST http://localhost:8082/list
+Disponível no **backoffice** fornecido.
+
+Adiciona um novo objeto [List](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#lists) com a informação enviada no body do pedido á base de dados.
+```json
+body: {
+  user: 6,
+  LIST: "NewList",
+  start_date: "2020-04-09 02:55:05",
+  end_date: "2020-06-09 02:55:05",
+  updater: 10,
+}
+```
+
+### DELETE http://localhost:8082/list/:id
+Disponível no **backoffice** fornecido.
+
+Apaga a [List](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#lists) especificada pelo parâmetro id 
+
+### GET http://localhost:8082/list/active
+Disponível no **backoffice** fornecido.
+
+Retorna a coleção de [Lists](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#lists) que se encontram ativas no momento.
+
+### GET http://localhost:8082/list/active/user/:id
+Disponível no **backoffice** fornecido.
+
+Retorna a coleção de [Lists](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#lists) ativas relativas ao [User](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#user) especificado no parâmetro id.
+
+### GET http://localhost:8082/role
+Disponível no **backoffice** fornecido.
+
+Retorna o conjunto de todos os objetos [Role](https://github.com/dleandro/Authentication-and-Authorization-Node-Component-/wiki/Endpoint-Documentation#roles) presentes na base de dados.
+
 ***
 
 ## Objetos da API e Estrutura de dados
@@ -133,9 +173,11 @@ users_roles: {
 * Descreve os endpoints da API que precisam de permissões para serem acedidos
 ```json
 permission: [{
+  id: 2,
   method: "POST",
   path: "/backoffice"
 },{
+  id: 1,
   method: "GET",
   path: "/backoffice"
 }]
